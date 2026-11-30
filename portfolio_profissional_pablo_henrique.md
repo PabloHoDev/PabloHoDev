@@ -111,11 +111,11 @@ o que aparece em algum projeto.
 
   Área            Tecnologias                                   Evidência
   --------------- --------------------------------------------- ------------------------------------------
-  Linguagens      TypeScript, Java, Python, C#                  todos os projetos em destaque
-  Backend         Node.js, Spring Boot, Next.js, .NET           pending-reconciliation, crowslot, workflow engine
+  Linguagens      TypeScript, Java, Python, C#                  destaques; C# só no dungeon crawler (outros)
+  Backend         Node.js, Spring Boot, Next.js                 pending-reconciliation, crowslot, workflow engine
   Arquitetura     REST, domínio isolado, ADRs                   workflow engine (10 ADRs), dungeon crawler
   Dados           PostgreSQL, Prisma, Drizzle, pandas, openpyxl pending-reconciliation, crowslot, excel-sync-tool
-  Qualidade       Vitest, Playwright, pytest, xUnit, CodeQL     CI em 4 dos 5 projetos em destaque
+  Qualidade       Vitest, Playwright, pytest, xUnit, CodeQL     CI nos 4 projetos em destaque
   Infra           Docker Compose, GitHub Actions, Vercel, Neon  workflow engine, excel-sync-tool
 
 Saíram da lista por falta de evidência pública: **Redis, RabbitMQ,
@@ -137,7 +137,7 @@ deve explicar:
 4.  Quais tecnologias foram utilizadas.
 5.  Onde acessar o repositório.
 
-Projetos em destaque (revisado em 27/11/2026, na ordem do README):
+Projetos em destaque (revisado em 30/11/2026, na ordem do README):
 
 #### pending-reconciliation (em construção)
 
@@ -170,14 +170,12 @@ Projetos em destaque (revisado em 27/11/2026, na ordem do README):
     ADRs, CI e CodeQL.
 -   Domínio em Java puro, sem Spring nem JPA.
 
-#### Dungeon Crawler (em andamento)
-
--   C#, .NET 10, xUnit. **Ainda não usa Unity.** Hoje roda no terminal,
-    e a camada Unity está planejada.
--   Direção das dependências verificada por testes. Ainda não tem CI.
-
 #### Fora do destaque
 
+-   **Dungeon Crawler** (C#, .NET 10, xUnit): saiu do destaque em
+    30/11/2026 e foi para "outros projetos". É um bom laboratório de
+    arquitetura, mas é C# e é jogo, e dispersa a mensagem de transição
+    para fullstack. Roda no terminal, ainda sem Unity e sem CI.
 -   **CorporateFlow Automation** (Python): vai para "outros projetos".
     Tem um tema parecido com o do excel-sync-tool, que está mais
     completo e tem demo.
