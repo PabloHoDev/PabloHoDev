@@ -17,7 +17,7 @@ Não há build nem dependências. Qualquer merge na `main` vai direto para o per
 | `docs/index.html` | Página "sobre mim" (HTML e CSS num arquivo só, sem JS) |
 | `docs/og.png` | Imagem de compartilhamento, gerada a partir de `assets/og.svg` |
 | `portfolio_profissional_pablo_henrique.md` | Documento de concepção, com as fases e a rotina de atualização |
-| `divulgacao/` | Roteiros e legendas de posts, uma pasta por campanha. Os vídeos e imagens ficam fora do repositório. Não vai para o GitHub Pages |
+| `divulgacao/` | Roteiros e legendas de posts (uma pasta por campanha) e textos de perfil, como o "Sobre" do LinkedIn em `perfil-linkedin/`. Os vídeos e imagens ficam fora do repositório. Não vai para o GitHub Pages |
 | `.github/` | CI, template de PR e templates de issue |
 
 ## Fluxo de trabalho
@@ -76,7 +76,7 @@ Os links só são conferidos no CI. Antes de linkar um repositório novo, confir
 ## Releases
 
 Marcos fechados viram tag SemVer anotada na `main` (`git tag -a vX.Y.Z`) com release no GitHub
-(`gh release create`) listando os PRs. A última é a `v1.0.0`.
+(`gh release create`) listando os PRs. Confira a última com `gh release list --limit 1`.
 
 ## Conteúdo
 
