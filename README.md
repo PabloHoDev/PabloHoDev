@@ -57,17 +57,12 @@ definições com estados inalcançáveis ou becos sem saída e só permite as tr
 autorização por papel e regras como `amount > 10000`. O domínio é Java puro, sem Spring, JPA nem HTTP,
 e é testado sem infraestrutura. As decisões estão registradas em 10 ADRs.
 
-### Dungeon Crawler · [`dotnet-dungeon-crawler`](https://github.com/PabloHoDev/dotnet-dungeon-crawler)
-
-`em andamento` · C# · .NET 10 · xUnit
-
-É um jogo que uso como laboratório de arquitetura. As regras ficam num núcleo em C# puro, e a direção
-das dependências entre as camadas é verificada por testes. Hoje ele roda no terminal. A camada em Unity
-ainda não existe.
-
 <details>
 <summary>Outros projetos</summary>
 
+- [`dotnet-dungeon-crawler`](https://github.com/PabloHoDev/dotnet-dungeon-crawler): jogo em C#
+  (.NET 10, xUnit) que uso como laboratório de arquitetura. As regras ficam num núcleo em C# puro, e a
+  direção das dependências é verificada por testes. Roda no terminal.
 - [`corporateflow-automation`](https://github.com/PabloHoDev/corporateflow-automation): automação de
   fluxos baseados em planilhas, em Python, com backup, validação, logs e pytest.
 - [`elt-pipeline`](https://github.com/PabloHoDev/elt-pipeline): estudo de pipeline de dados com pandas.
@@ -84,7 +79,7 @@ Só entra aqui o que está em algum projeto acima.
 | Área               | Tecnologias                                                       | Onde ver                                  |
 | ------------------ | ----------------------------------------------------------------- | ----------------------------------------- |
 | Linguagens         | TypeScript, Java, Python, C#                                      | todos os projetos acima                   |
-| Backend            | Node.js, Spring Boot, Next.js (App Router, Server Actions), .NET  | conciliação, Crowslot, workflow engine    |
+| Backend            | Node.js, Spring Boot, Next.js (App Router, Server Actions)        | conciliação, Crowslot, workflow engine    |
 | Dados              | PostgreSQL, Prisma, Drizzle, pandas, openpyxl                     | conciliação, Crowslot, excel-sync-tool    |
 | Qualidade          | Vitest, Playwright, pytest, xUnit, GitHub Actions, CodeQL         | conciliação, Crowslot, excel-sync-tool, workflow engine |
 | Infra              | Docker Compose, Vercel, Neon                                      | workflow engine, demo do excel-sync-tool  |
