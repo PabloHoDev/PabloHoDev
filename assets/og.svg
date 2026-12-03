@@ -19,6 +19,6 @@
     <text x="80" y="356" class="out">fullstack em transição · background em ciência de dados</text>
     <text x="80" y="432"><tspan class="prompt">~ $</tspan><tspan class="cmd"> ls projetos/</tspan></text>
     <text x="80" y="478" class="out">pending-reconciliation  crowslot  workflow-engine</text>
-    <text x="80" y="524" class="out">excel-sync-tool</text>
+    <text x="80" y="524" class="out">excel-sync-tool  gestao-comercio</text>
   </g>
 </svg>

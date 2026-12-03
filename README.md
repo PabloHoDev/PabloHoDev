@@ -25,6 +25,20 @@ Postgres é organizado em camadas (`raw → staging → crp → analytics`), com
 antes e depois. Uma aplicação web serve para operar o processo. Tudo roda com dados sintéticos de uma
 empresa fictícia.
 
+### Gestão para pequeno comércio · [`gestao-comercio`](https://github.com/PabloHoDev/gestao-comercio) · [`vitrine-loja`](https://github.com/PabloHoDev/vitrine-loja)
+
+`em construção` · PHP · Laravel · MySQL · Alpine.js · Pest · Next.js · TypeScript · Vitest
+
+**O problema:** uma loja pequena que vende bem pelo WhatsApp, mas controla vendas, crediário, estoque e
+caixa em planilha e caderninho.<br>
+**O que construí:** um app de gestão em Laravel, instalável no celular, que roda em produção numa loja
+real. O repositório é a versão aberta, com marca e dados fictícios. Nada é apagado: o banco bloqueia
+`DELETE`, e corrigir uma venda vira um estorno com motivo e auditoria gravada por trigger. O app usa um
+usuário de banco sem `DROP` nem `ALTER`, calcula dinheiro em centavos e roda numa hospedagem
+compartilhada sem SSH, com o pacote de deploy montado pela CI. A vitrine é um site estático em Next.js:
+o carrinho vira um pedido no WhatsApp, com um link que recalcula os valores pelo catálogo. Ainda faltam
+os dados de demonstração, a demo no ar e a integração entre os dois.
+
 ### Crowslot · [`crowslot-saas`](https://github.com/PabloHoDev/crowslot-saas)
 
 `em desenvolvimento` · Next.js · TypeScript · Prisma · PostgreSQL · Auth.js · Zod · Stripe
@@ -78,10 +92,10 @@ Só entra aqui o que está em algum projeto acima.
 
 | Área               | Tecnologias                                                       | Onde ver                                  |
 | ------------------ | ----------------------------------------------------------------- | ----------------------------------------- |
-| Linguagens         | TypeScript, Java, Python, C#                                      | todos os projetos acima                   |
-| Backend            | Node.js, Spring Boot, Next.js (App Router, Server Actions)        | conciliação, Crowslot, workflow engine    |
-| Dados              | PostgreSQL, Prisma, Drizzle, pandas, openpyxl                     | conciliação, Crowslot, excel-sync-tool    |
-| Qualidade          | Vitest, Playwright, pytest, xUnit, GitHub Actions, CodeQL         | conciliação, Crowslot, excel-sync-tool, workflow engine |
+| Linguagens         | TypeScript, Java, Python, PHP, C#                                 | todos os projetos acima                   |
+| Backend            | Node.js, Spring Boot, Laravel, Next.js (App Router, Server Actions) | conciliação, gestão, Crowslot, workflow engine |
+| Dados              | PostgreSQL, MySQL, Prisma, Drizzle, pandas, openpyxl              | conciliação, gestão, Crowslot, excel-sync-tool |
+| Qualidade          | Vitest, Playwright, Pest, pytest, xUnit, GitHub Actions, CodeQL   | conciliação, gestão, Crowslot, excel-sync-tool, workflow engine |
 | Infra              | Docker Compose, Vercel, Neon                                      | workflow engine, demo do excel-sync-tool  |
 
 ## Como trabalho
