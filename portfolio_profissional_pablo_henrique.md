@@ -111,11 +111,13 @@ o que aparece em algum projeto.
 
   Área            Tecnologias                                   Evidência
   --------------- --------------------------------------------- ------------------------------------------
-  Linguagens      TypeScript, Java, Python, C#                  destaques; C# só no dungeon crawler (outros)
-  Backend         Node.js, Spring Boot, Next.js                 pending-reconciliation, crowslot, workflow engine
+  Linguagens      TypeScript, Java, Python, PHP, C#             destaques; C# só no dungeon crawler (outros)
+  Backend         Node.js, Spring Boot, Laravel, Next.js        pending-reconciliation, gestao-comercio, crowslot, workflow engine
   Arquitetura     REST, domínio isolado, ADRs                   workflow engine (10 ADRs), dungeon crawler
-  Dados           PostgreSQL, Prisma, Drizzle, pandas, openpyxl pending-reconciliation, crowslot, excel-sync-tool
-  Qualidade       Vitest, Playwright, pytest, xUnit, CodeQL     CI nos 4 projetos em destaque
+  Dados           PostgreSQL, MySQL, Prisma, Drizzle, pandas,   pending-reconciliation, gestao-comercio, crowslot,
+                  openpyxl                                      excel-sync-tool
+  Qualidade       Vitest, Playwright, Pest, pytest, xUnit,      CI nos 5 projetos em destaque
+                  CodeQL
   Infra           Docker Compose, GitHub Actions, Vercel, Neon  workflow engine, excel-sync-tool
 
 Saíram da lista por falta de evidência pública: **Redis, RabbitMQ,
@@ -137,7 +139,7 @@ deve explicar:
 4.  Quais tecnologias foram utilizadas.
 5.  Onde acessar o repositório.
 
-Projetos em destaque (revisado em 30/11/2026, na ordem do README):
+Projetos em destaque (revisado em 03/12/2026, na ordem do README):
 
 #### pending-reconciliation (em construção)
 
@@ -150,6 +152,19 @@ Projetos em destaque (revisado em 30/11/2026, na ordem do README):
     400 mil só raramente, fora da rotina. No README: "cerca de 40 mil,
     bem mais nos picos". A descrição do repositório ainda diz "+ de 400
     mil linhas" e deve ser ajustada.
+
+#### gestao-comercio + vitrine-loja (em construção)
+
+-   PHP 8.4, Laravel 13, MySQL 5.7, Alpine.js, Pest; vitrine em Next.js,
+    TypeScript e Vitest.
+-   Versão aberta, com a marca fictícia Ateliê Lume, de um app que roda
+    em produção numa loja real (sem o nome da loja).
+    Nada é apagado (trigger anti-DELETE, estorno com auditoria), dois
+    usuários de banco, dinheiro em centavos, deploy sem SSH.
+-   Entrou em 03/12/2026, quando os dois repositórios ficaram públicos.
+    Faltam os dados de demonstração, a demo no ar, os prints e a
+    integração vitrine ↔ gestão. A vitrine não entra no `ls projetos/`
+    por espaço: aparece na seção da gestão.
 
 #### crowslot-saas (em desenvolvimento)
 
