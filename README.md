@@ -111,6 +111,41 @@ decisões documentadas. Ainda erro, mas cada projeto sai mais bem feito que o an
 - **Regra de negócio tem teste.** Quando corrijo um bug, ele ganha um teste que o reproduz.
 - **Demos usam dados fictícios.** Os problemas vêm do mundo real, mas nenhum dado real sai dele.
 
+## Formação
+
+**Bacharelado em Ciência da Computação**, com conclusão prevista para o 1º semestre de 2027.
+Somando as cargas dos meus 15 certificados, são 1.529,5 horas: 5 certificações de competência da
+graduação e 10 cursos livres.
+
+<details>
+<summary>Certificações e cursos</summary>
+
+| Certificação de competência | Disciplinas | Horas |
+| --- | --- | ---: |
+| Gerência, Organização e Recuperação das Informações | Desenvolvimento Web (HTML5, CSS, JavaScript, PHP), Banco de Dados, Programação em C, Protocolos de Redes | 360 |
+| Programação para Internet | Introdução à Programação, Desenvolvimento Web (HTML5, CSS, JavaScript, PHP), Paradigmas de Programação em Python | 280 |
+| Programação de Sistemas de Informação | Introdução à Programação, Orientação a Objetos em Java, Modelagem de Sistemas em UML | 240 |
+| Concepção de Algoritmos Eficientes, Estáveis e Escaláveis | Estrutura de Dados, Algoritmos e Complexidade, Algoritmos em Grafos | 220 |
+| Conexão Comunitária e Prática Transformadora | Programação de Microcontroladores | 80 |
+
+| Curso livre | Horas |
+| --- | ---: |
+| Python 3 do Básico ao Avançado, com Projetos Reais | 141,5 |
+| Formação Plena em Análise e Ciência de Dados | 38 |
+| Power BI + SQL Server | 36,5 |
+| Banco de Dados Oracle Completo: SQL + PL/SQL + Modelagem | 32 |
+| Excel Completo do Básico ao Avançado | 28,5 |
+| Oracle SQL Especialista: do Básico ao Avançado | 24,5 |
+| Oracle PL/SQL Especialista: do Básico ao Avançado | 23,5 |
+| Power BI Completo: do Básico ao Avançado | 10 |
+| Banco de Dados SQL do Zero ao Avançado + Projetos Reais | 8 |
+| SQL Server para BI | 7 |
+
+Desenvolvimento Web (120 h) e Introdução à Programação (80 h) fazem parte de duas certificações cada,
+e por isso entram duas vezes na soma. Sem repetir, são 1.329,5 horas.
+
+</details>
+
 ---
 
 [Sobre mim](https://pablohodev.github.io/PabloHoDev/) · [LinkedIn](https://www.linkedin.com/in/pablo-henrique-oliveira-7a4610227/) · [GitHub](https://github.com/PabloHoDev)

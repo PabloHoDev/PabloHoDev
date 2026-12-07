@@ -44,7 +44,7 @@ Dados: SQL, PostgreSQL, Oracle, Python, PySpark, Power BI, DAX, ETL
 Dev: TypeScript, React/Next.js, Node.js, Python, Java, C#
 Infra: Docker, Git, CI/CD com GitHub Actions, APIs REST
 
-🎓 Graduado em Ciência da Computação
+🎓 Graduando em Ciência da Computação (conclusão em 2027)
 📍 Fortaleza, CE | Aberto a oportunidades em Desenvolvimento Fullstack e Engenharia de Dados
 🔗 Portfólio: https://pablohodev.github.io/PabloHoDev/
 🔗 GitHub: https://github.com/PabloHoDev
@@ -60,6 +60,7 @@ Infra: Docker, Git, CI/CD com GitHub Actions, APIs REST
 - PostgreSQL entrou em "Dados" e GitHub Actions em "Infra", porque aparecem nos projetos.
 - Link da página "sobre mim" ao lado do GitHub.
 - Sem `**`: o LinkedIn mostraria os asteriscos.
+- Em 06/12/2026, "Graduado" virou "Graduando (conclusão em 2027)", igual ao currículo: a conclusão está prevista para o 1º semestre de 2027.
 
 ## Quando atualizar
 
