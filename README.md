@@ -4,7 +4,7 @@ Venho da ciência de dados e da operação, onde todo dia chega uma base nova, a
 uma aba por equipe e alguém confere tudo linha por linha. Quase tudo o que está aqui nasceu desse tipo
 de problema. Hoje estou em **transição para o desenvolvimento fullstack**, com o pé mais firme no
 backend: regras de negócio que precisam estar certas, dados que não podem se perder e sistemas que
-registram o que fizeram.
+registram o que fizeram. Um desses sistemas concilia cerca de 40 mil registros num dia comum; outro está em uso numa loja de verdade.
 
 ---
 
@@ -148,4 +148,4 @@ e por isso entram duas vezes na soma. Sem repetir, são 1.329,5 horas.
 
 ---
 
-[Sobre mim](https://pablohodev.github.io/PabloHoDev/) · [LinkedIn](https://www.linkedin.com/in/pablo-henrique-oliveira-7a4610227/) · [GitHub](https://github.com/PabloHoDev)
+[Sobre mim](https://pablohodev.github.io/PabloHoDev/) · [LinkedIn](https://www.linkedin.com/in/pablohodev/) · [GitHub](https://github.com/PabloHoDev)
