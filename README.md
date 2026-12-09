@@ -148,4 +148,4 @@ e por isso entram duas vezes na soma. Sem repetir, são 1.329,5 horas.
 
 ---
 
-[Sobre mim](https://pablohodev.github.io/PabloHoDev/) · [LinkedIn](https://www.linkedin.com/in/pablo-henrique-oliveira-7a4610227/) · [GitHub](https://github.com/PabloHoDev)
+[Sobre mim](https://pablohodev.github.io/PabloHoDev/) · [LinkedIn](https://www.linkedin.com/in/pablohodev/) · [GitHub](https://github.com/PabloHoDev)
