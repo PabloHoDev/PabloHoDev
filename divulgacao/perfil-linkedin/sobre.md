@@ -1,10 +1,11 @@
 # LinkedIn: título e "Sobre"
 
-Texto do perfil (30/11/2026). Parte do "Sobre" que o Pablo já usava, com a lista de projetos
-ajustada ao plano de ação da transição para fullstack: cada projeto aparece com a situação real,
-igual ao README, e o que ainda não começou fica em "Próximos projetos".
+Texto do perfil (15/12/2026). Cada projeto aparece com a situação que o README dele declara, e o que
+ainda não começou fica em "Próximos projetos". "Funcionando" vem primeiro: quem lê vê antes o que já
+pode abrir e testar.
 
-O LinkedIn não interpreta Markdown: o texto abaixo não usa `**negrito**`.
+O LinkedIn não interpreta Markdown: o texto abaixo não usa `**negrito**`. O "Sobre" aceita até 2.600
+caracteres e este tem cerca de 2.590. Para acrescentar algo, corte outra coisa.
 
 ## Título (headline)
 
@@ -17,57 +18,73 @@ Desenvolvedor Fullstack em transição | BI, dados e automação | TypeScript ·
 ```text
 Transformo dados e processos complexos em sistemas que funcionam.
 
-Minha base é em Business Intelligence, automação e análise de dados: criei processos do zero, indicadores, dashboards e integrações que deram eficiência operacional e apoiaram decisões do negócio. Agora estou levando essa experiência para o desenvolvimento fullstack, construindo na prática os projetos que sustentam essa transição.
-
-🚀 Em desenvolvimento no meu GitHub
-• Crowslot: SaaS multi-tenant de agenda para salões e barbearias, com Next.js, Prisma, PostgreSQL e Auth.js. O isolamento entre empresas é garantido pelo próprio banco, e a agenda não aceita horários sobrepostos. Próximo passo: deploy com login de demonstração.
-• Conciliação diária de pendências: motor idempotente e transacional para um extrato de cerca de 40 mil registros por dia, com histórico e auditoria, rodando só com dados sintéticos.
+Minha base é Business Intelligence, automação e análise de dados. Estruturei do zero dois processos nacionais sem operação consolidada, com mais de 10 regionais: um passa de 1 milhão e o outro chega a 700 mil análises por mês. Criei o processo operacional da equipe e das análises, com indicadores, dashboards e integrações. Agora levo essa experiência para o desenvolvimento fullstack.
 
 ✅ Funcionando
-• Enterprise Workflow Engine: fluxos de aprovação versionados e auditáveis em Java e Spring Boot, com as decisões registradas em 10 ADRs.
-• excel-sync-tool: uma conferência de planilha que levava cerca de 55 minutos passa a rodar em menos de 1 segundo, com demo online.
+• Vitrine online: demo no ar em Next.js, com catálogo, carrinho e pedido pelo WhatsApp e link que confere os valores.
+• excel-sync-tool: uma conferência de planilha de cerca de 55 minutos passa a rodar em menos de 1 segundo, com demo no ar.
+
+🚀 Em desenvolvimento
+• Gestão para pequeno comércio: vendas, crediário, estoque e caixa em PHP/Laravel e MySQL, já em uso numa loja real. Faltam a demo pública e a integração com a vitrine.
+• Conciliação de pendências: motor idempotente e transacional para cerca de 40 mil registros por dia, com histórico e auditoria, só com dados sintéticos.
+• Crowslot: SaaS multi-tenant de agenda para salões e barbearias (Next.js, Prisma, PostgreSQL). O próprio banco isola os dados de cada empresa e impede horários sobrepostos.
+• Enterprise Workflow Engine: fluxos de aprovação versionados e auditáveis em Java e Spring Boot, com 9 decisões registradas em ADRs. Versão 0.1.0 em validação.
 
 🗺️ Próximos projetos
-• Citara: app com IA (RAG) para conversar com documentos, citando o trecho e a página da fonte e medindo a qualidade das respostas
-• Crowslot em tempo real: agenda ao vivo com WebSockets
-• Crowslot mobile: app com modo offline usando a mesma API da web
+• Citara: IA (RAG) para conversar com documentos, citando a fonte e medindo a qualidade das respostas
+• Crowslot em tempo real (WebSockets) e mobile com modo offline
 • Orvalia Commerce: e-commerce em microsserviços com mensageria
 
 💡 Por que dados + desenvolvimento?
-Quem vem de BI entende o negócio, modela dados com cuidado e escreve consultas eficientes. Isso me permite construir sistemas que não só funcionam, mas usam bem a informação.
+Quem vem de BI entende o negócio, modela dados com cuidado e escreve consultas eficientes.
 
 🧭 Como trabalho
-Branch, Pull Request e CI verde antes de qualquer coisa entrar na main; regra de negócio com teste; decisões importantes documentadas; demos sempre com dados fictícios.
+Branch, Pull Request e CI verde antes de entrar na main; regra de negócio com teste; decisões documentadas; demos com dados fictícios.
 
 🛠️ Stack
-Dados: SQL, PostgreSQL, Oracle, Python, PySpark, Power BI, DAX, ETL
-Dev: TypeScript, React/Next.js, Node.js, Python, Java, C#
-Infra: Docker, Git, CI/CD com GitHub Actions, APIs REST
+Back-end: Node.js, Java/Spring Boot, PHP/Laravel, Python, C#/.NET, APIs REST
+Front-end: TypeScript, React, Next.js, Tailwind CSS
+Bancos e ORMs: PostgreSQL, MySQL, Oracle, Prisma, Drizzle
+Dados e BI: SQL, pandas, PySpark, Power BI, DAX, ETL
+Testes: Vitest, Playwright, pytest, JUnit, Pest, xUnit
+Infra: Docker, Git, GitHub Actions, Vercel
 
-🎓 Graduando em Ciência da Computação (conclusão em 2027)
-📍 Fortaleza, CE | Aberto a oportunidades em Desenvolvimento Fullstack e Engenharia de Dados
+🎓 Ciência da Computação (conclusão no 1º semestre de 2027) | Pós-graduação em Cibersegurança a partir de 2027
+📍 Fortaleza, CE | Aberto a oportunidades em Desenvolvimento Fullstack
 🔗 Portfólio: https://pablohodev.github.io/PabloHoDev/
 🔗 GitHub: https://github.com/PabloHoDev
+🔗 CrowStack: https://crowstack.com.br
 ```
 
 ## O que mudou em relação ao texto anterior
 
-- Abertura, "Por que dados + desenvolvimento?", stack, formação e localização foram mantidos.
-- "Em desenvolvimento" agora tem os dois projetos que existem e estão em construção, com o que já está pronto em cada um.
-- Nova seção "Funcionando", com os dois projetos que já rodam. Antes eles não apareciam.
-- "Próximos projetos" segue o plano de ação: o RAG ganhou nome (Citara) e o diferencial (avaliação das respostas); tempo real e mobile viraram evoluções do Crowslot; o e-commerce ganhou nome (Orvalia Commerce) e ficou por último.
-- Nova seção "Como trabalho", com o processo que o portfólio mostra.
-- PostgreSQL entrou em "Dados" e GitHub Actions em "Infra", porque aparecem nos projetos.
-- Link da página "sobre mim" ao lado do GitHub.
-- Sem `**`: o LinkedIn mostraria os asteriscos.
-- Em 06/12/2026, "Graduado" virou "Graduando (conclusão em 2027)", igual ao currículo: a conclusão está prevista para o 1º semestre de 2027.
+Em 15/12/2026, conferido com o README de cada repositório:
+
+- "Funcionando" passou para antes de "Em desenvolvimento".
+- A vitrine entrou em "Funcionando": a demo está no ar (release v0.5.0). Ela é estática de propósito,
+  então o texto não fala em "falta banco".
+- A gestão para pequeno comércio entrou em "Em desenvolvimento", e não em "Funcionando": o README dela
+  diz "em construção" e ainda faltam a demo pública e a integração com a vitrine. O banco já está
+  pronto. O destaque é que ela já está em uso numa loja real.
+- O Enterprise Workflow Engine voltou para "Em desenvolvimento": o README dele diz "versão 0.1.0
+  implementada, aguardando validação", e a demo só roda localmente. São 9 ADRs (ADR-000 a ADR-008), não 10.
+- A abertura ganhou os volumes dos processos que o Pablo estruturou (mais de 1 milhão e 700 mil
+  análises por mês, mais de 10 regionais), sem nome de empresa.
+- Stack separada por área, só com o que aparece nos projetos ou no trabalho com dados. Prisma e Drizzle
+  ficam em "Bancos e ORMs".
+- Formação: conclusão no 1º semestre de 2027 e pós-graduação em Cibersegurança a partir de 2027.
+- Link do site da CrowStack no rodapé. Ele não entra em "Funcionando" porque o código
+  (`crowstack-site`) é privado. Se o repositório ficar público, pode entrar.
 
 ## Quando atualizar
 
 | Quando | O que mudar |
 |---|---|
+| Demo da gestão no ar e integrada à vitrine | Gestão vai para "Funcionando", junto da vitrine |
 | Crowslot no ar (#11) | Vai para "Funcionando", com o link da demo |
-| Conciliação v0.1 publicada (#12) | Vai para "Funcionando", com o link |
+| Demo da Conciliação no ar (#12) | Vai para "Funcionando", com o link |
+| Workflow Engine com a 0.1.0 validada e publicada | Volta para "Funcionando" |
+| `crowstack-site` público | O site pode entrar em "Funcionando" |
 | `citara` começar de verdade (#15) | Sai de "Próximos" e entra em "Em desenvolvimento" |
 | Tempo real (#16) ou mobile (#17) prontos | Sai de "Próximos" e vira funcionalidade descrita no Crowslot |
 | `orvalia-commerce` começar de verdade (#18) | Sai de "Próximos" e entra em "Em desenvolvimento" |

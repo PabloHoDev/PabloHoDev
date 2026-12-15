@@ -113,7 +113,7 @@ o que aparece em algum projeto.
   --------------- --------------------------------------------- ------------------------------------------
   Linguagens      TypeScript, Java, Python, PHP, C#             destaques; C# só no dungeon crawler (outros)
   Backend         Node.js, Spring Boot, Laravel, Next.js        pending-reconciliation, gestao-comercio, crowslot, workflow engine
-  Arquitetura     REST, domínio isolado, ADRs                   workflow engine (10 ADRs), dungeon crawler
+  Arquitetura     REST, domínio isolado, ADRs                   workflow engine (9 ADRs), dungeon crawler
   Dados           PostgreSQL, MySQL, Prisma, Drizzle, pandas,   pending-reconciliation, gestao-comercio, crowslot,
                   openpyxl                                      excel-sync-tool
   Qualidade       Vitest, Playwright, Pest, pytest, xUnit,      CI nos 5 projetos em destaque
@@ -139,7 +139,7 @@ deve explicar:
 4.  Quais tecnologias foram utilizadas.
 5.  Onde acessar o repositório.
 
-Projetos em destaque (revisado em 03/12/2026, na ordem do README):
+Projetos em destaque (revisado em 15/12/2026, na ordem do README):
 
 #### pending-reconciliation (em construção)
 
@@ -162,8 +162,9 @@ Projetos em destaque (revisado em 03/12/2026, na ordem do README):
     Nada é apagado (trigger anti-DELETE, estorno com auditoria), dois
     usuários de banco, dinheiro em centavos, deploy sem SSH.
 -   Entrou em 03/12/2026, quando os dois repositórios ficaram públicos.
-    Faltam os dados de demonstração, a demo no ar, os prints e a
-    integração vitrine ↔ gestão. A vitrine não entra no `ls projetos/`
+    A vitrine está no ar (v0.5.0). Na gestão faltam os dados de
+    demonstração, a demo pública e os prints, e falta a integração
+    vitrine ↔ gestão. A vitrine não entra no `ls projetos/`
     por espaço: aparece na seção da gestão.
 
 #### crowslot-saas (em desenvolvimento)
@@ -179,10 +180,12 @@ Projetos em destaque (revisado em 03/12/2026, na ordem do README):
 -   Na demo, a conferência de 160 processos em 4 abas cai de cerca de
     55 min para menos de 1 s.
 
-#### Enterprise Workflow Engine (funcional)
+#### Enterprise Workflow Engine (em desenvolvimento)
 
--   Java 25, Spring Boot, PostgreSQL, Docker. API REST, console web, 10
+-   Java 25, Spring Boot, PostgreSQL, Docker. API REST, console web, 9
     ADRs, CI e CodeQL.
+-   O README do repositório diz "versão 0.1.0 implementada, aguardando
+    validação e publicação". A demo só roda localmente.
 -   Domínio em Java puro, sem Spring nem JPA.
 
 #### Fora do destaque

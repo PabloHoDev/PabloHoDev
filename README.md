@@ -36,8 +36,9 @@ real. O repositório é a versão aberta, com marca e dados fictícios. Nada é 
 `DELETE`, e corrigir uma venda vira um estorno com motivo e auditoria gravada por trigger. O app usa um
 usuário de banco sem `DROP` nem `ALTER`, calcula dinheiro em centavos e roda numa hospedagem
 compartilhada sem SSH, com o pacote de deploy montado pela CI. A vitrine é um site estático em Next.js:
-o carrinho vira um pedido no WhatsApp, com um link que recalcula os valores pelo catálogo. Ainda faltam
-os dados de demonstração, a demo no ar e a integração entre os dois.
+o carrinho vira um pedido no WhatsApp, com um link que recalcula os valores pelo catálogo, e já está
+[no ar](https://vitrine-loja-crowstack.vercel.app). Na gestão ainda faltam os dados de demonstração e a
+demo pública, e falta a integração entre os dois.
 
 ### Crowslot · [`crowslot-saas`](https://github.com/PabloHoDev/crowslot-saas)
 
@@ -64,12 +65,13 @@ em menos de 1 segundo.
 
 ### Enterprise Workflow Engine · [`enterprise-workflow-engine`](https://github.com/PabloHoDev/enterprise-workflow-engine)
 
-`funcional` · Java 25 · Spring Boot · PostgreSQL · Docker · API REST + console web
+`em desenvolvimento` · Java 25 · Spring Boot · PostgreSQL · Docker · API REST + console web
 
 Um motor que transforma processos de aprovação em fluxos versionados e auditáveis. Ele recusa
 definições com estados inalcançáveis ou becos sem saída e só permite as transições previstas, com
 autorização por papel e regras como `amount > 10000`. O domínio é Java puro, sem Spring, JPA nem HTTP,
-e é testado sem infraestrutura. As decisões estão registradas em 10 ADRs.
+e é testado sem infraestrutura. As decisões estão registradas em 9 ADRs. A versão 0.1.0 está
+implementada e em validação.
 
 <details>
 <summary>Outros projetos</summary>
