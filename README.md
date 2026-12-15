@@ -22,8 +22,11 @@ pendências de cada parceiro. É preciso atualizar as que já estão em acompanh
 e separar as devolvidas, sem perder nenhum protocolo. Antes, isso era feito com planilhas e macros.<br>
 **O que construí:** um motor de conciliação idempotente e transacional, com regras versionadas. O
 Postgres é organizado em camadas (`raw → staging → crp → analytics`), com histórico SCD2 e auditoria de
-antes e depois. Uma aplicação web serve para operar o processo. Tudo roda com dados sintéticos de uma
-empresa fictícia.
+antes e depois. Tudo roda com dados sintéticos de uma empresa fictícia.<br>
+**Onde está:** as etapas 0 a 4 de um roteiro que vai da 0 à 8 estão prontas, até a release
+[`v0.3.0`](https://github.com/PabloHoDev/pending-reconciliation/releases/tag/v0.3.0): gerador sintético,
+resolução de entidades e estados com SCD2, auditoria e travas. Faltam a camada analítica, a aplicação
+web para operar o processo e a demo no ar.
 
 ### Gestão para pequeno comércio · [`gestao-comercio`](https://github.com/PabloHoDev/gestao-comercio) · [`vitrine-loja`](https://github.com/PabloHoDev/vitrine-loja)
 
