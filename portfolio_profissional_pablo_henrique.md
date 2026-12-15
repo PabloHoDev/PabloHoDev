@@ -150,8 +150,9 @@ Projetos em destaque (revisado em 15/12/2026, na ordem do README):
     SCD2 e auditoria, e roda só com dados sintéticos.
 -   Volume: cerca de 40 mil num dia comum. Pode chegar a 150 mil, e a
     400 mil só raramente, fora da rotina. No README: "cerca de 40 mil,
-    bem mais nos picos". A descrição do repositório ainda diz "+ de 400
-    mil linhas" e deve ser ajustada.
+    bem mais nos picos".
+-   Etapas 0 a 4 de 8 prontas (release `v0.3.0`). Faltam a camada
+    analítica, a interface web e a demo no ar (#12).
 
 #### gestao-comercio + vitrine-loja (em construção)
 
