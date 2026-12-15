@@ -18,11 +18,11 @@ Desenvolvedor Fullstack em transição | BI, dados e automação | TypeScript ·
 ```text
 Transformo dados e processos complexos em sistemas que funcionam.
 
-Minha base é Business Intelligence, automação e análise de dados. Estruturei do zero dois processos nacionais sem operação consolidada, com mais de 10 regionais: um passa de 1 milhão e o outro chega a 700 mil análises por mês. Criei o processo operacional da equipe e das análises, com indicadores, dashboards e integrações. Agora levo essa experiência para o desenvolvimento fullstack.
+Minha base é Business Intelligence, automação e análise de dados. Estruturei do zero dois processos nacionais sem operação consolidada, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700 mil analisados por mês. Criei o processo operacional da equipe, com indicadores, dashboards e integrações. Agora levo essa experiência para o desenvolvimento fullstack.
 
 ✅ Funcionando
-• Vitrine online: demo no ar em Next.js, com catálogo, carrinho e pedido pelo WhatsApp e link que confere os valores.
-• excel-sync-tool: uma conferência de planilha de cerca de 55 minutos passa a rodar em menos de 1 segundo, com demo no ar.
+• Vitrine online: demo no ar em Next.js, com catálogo, carrinho e pedido pelo WhatsApp e link que confere os preços pelo catálogo.
+• excel-sync-tool: uma conferência manual de planilha de cerca de 55 minutos cai para menos de 1 segundo, com demo no ar.
 
 🚀 Em desenvolvimento
 • Gestão para pequeno comércio: vendas, crediário, estoque e caixa em PHP/Laravel e MySQL, já em uso numa loja real. Faltam a demo pública e a integração com a vitrine.
@@ -50,7 +50,7 @@ Testes: Vitest, Playwright, pytest, JUnit, Pest, xUnit
 Infra: Docker, Git, GitHub Actions, Vercel
 
 🎓 Ciência da Computação (conclusão no 1º semestre de 2027) | Pós-graduação em Cibersegurança a partir de 2027
-📍 Fortaleza, CE | Aberto a oportunidades em Desenvolvimento Fullstack
+📍 Fortaleza, CE | Aberto a vagas remotas em Desenvolvimento Fullstack
 🔗 Portfólio: https://pablohodev.github.io/PabloHoDev/
 🔗 GitHub: https://github.com/PabloHoDev
 🔗 CrowStack: https://crowstack.com.br
@@ -68,11 +68,12 @@ Em 15/12/2026, conferido com o README de cada repositório:
   pronto. O destaque é que ela já está em uso numa loja real.
 - O Enterprise Workflow Engine voltou para "Em desenvolvimento": o README dele diz "versão 0.1.0
   implementada, aguardando validação", e a demo só roda localmente. São 9 ADRs (ADR-000 a ADR-008), não 10.
-- A abertura ganhou os volumes dos processos que o Pablo estruturou (mais de 1 milhão e 700 mil
-  análises por mês, mais de 10 regionais), sem nome de empresa.
+- A abertura ganhou os volumes dos processos que o Pablo estruturou (mais de R$ 1 milhão e R$ 700 mil
+  em valor financeiro analisado por mês, mais de 10 regionais), sem nome de empresa.
 - Stack separada por área, só com o que aparece nos projetos ou no trabalho com dados. Prisma e Drizzle
   ficam em "Bancos e ORMs".
 - Formação: conclusão no 1º semestre de 2027 e pós-graduação em Cibersegurança a partir de 2027.
+- Só vagas remotas: "Aberto a oportunidades" virou "Aberto a vagas remotas", na linha da localização.
 - Link do site da CrowStack no rodapé. Ele não entra em "Funcionando" porque o código
   (`crowstack-site`) é privado. Se o repositório ficar público, pode entrar.
 
