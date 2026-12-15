@@ -50,7 +50,7 @@ Testes: Vitest, Playwright, pytest, JUnit, Pest, xUnit
 Infra: Docker, Git, GitHub Actions, Vercel
 
 🎓 Ciência da Computação (conclusão no 1º semestre de 2027) | Pós-graduação em Cibersegurança a partir de 2027
-📍 Fortaleza, CE | Aberto a oportunidades em Desenvolvimento Fullstack
+📍 Fortaleza, CE | Aberto a vagas remotas em Desenvolvimento Fullstack
 🔗 Portfólio: https://pablohodev.github.io/PabloHoDev/
 🔗 GitHub: https://github.com/PabloHoDev
 🔗 CrowStack: https://crowstack.com.br
@@ -73,6 +73,7 @@ Em 15/12/2026, conferido com o README de cada repositório:
 - Stack separada por área, só com o que aparece nos projetos ou no trabalho com dados. Prisma e Drizzle
   ficam em "Bancos e ORMs".
 - Formação: conclusão no 1º semestre de 2027 e pós-graduação em Cibersegurança a partir de 2027.
+- Só vagas remotas: "Aberto a oportunidades" virou "Aberto a vagas remotas", na linha da localização.
 - Link do site da CrowStack no rodapé. Ele não entra em "Funcionando" porque o código
   (`crowstack-site`) é privado. Se o repositório ficar público, pode entrar.
 
