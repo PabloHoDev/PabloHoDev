@@ -21,8 +21,8 @@ Transformo dados e processos complexos em sistemas que funcionam.
 Minha base é Business Intelligence, automação e análise de dados. Estruturei do zero dois processos nacionais sem operação consolidada, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700 mil analisados por mês. Criei o processo operacional da equipe, com indicadores, dashboards e integrações. Agora levo essa experiência para o desenvolvimento fullstack.
 
 ✅ Funcionando
-• Vitrine online: demo no ar em Next.js, com catálogo, carrinho e pedido pelo WhatsApp e link que confere os valores.
-• excel-sync-tool: uma conferência de planilha de cerca de 55 minutos passa a rodar em menos de 1 segundo, com demo no ar.
+• Vitrine online: demo no ar em Next.js, com catálogo, carrinho e pedido pelo WhatsApp e link que confere os preços pelo catálogo.
+• excel-sync-tool: uma conferência manual de planilha de cerca de 55 minutos cai para menos de 1 segundo, com demo no ar.
 
 🚀 Em desenvolvimento
 • Gestão para pequeno comércio: vendas, crediário, estoque e caixa em PHP/Laravel e MySQL, já em uso numa loja real. Faltam a demo pública e a integração com a vitrine.
