@@ -1,10 +1,16 @@
 <img src="assets/header.svg" width="100%" alt="Terminal com os comandos whoami, cat foco.txt e ls projetos: Pablo Henrique Oliveira, backend, automação e dados.">
 
-Venho da ciência de dados e da operação, onde todo dia chega uma base nova, a planilha de controle tem
-uma aba por equipe e alguém confere tudo linha por linha. Quase tudo o que está aqui nasceu desse tipo
-de problema. Hoje estou em **transição para o desenvolvimento fullstack**, com o pé mais firme no
-backend: regras de negócio que precisam estar certas, dados que não podem se perder e sistemas que
-registram o que fizeram. Um desses sistemas concilia cerca de 40 mil registros num dia comum; outro está em uso numa loja de verdade.
+**Transformo dados e processos complexos em sistemas que funcionam.**
+
+Minha base é Business Intelligence, automação e análise de dados. Estruturei do zero dois processos
+nacionais sem operação consolidada, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a
+R$ 700 mil analisados por mês. Criei o processo operacional da equipe, com indicadores, dashboards e
+integrações.
+
+Agora levo essa experiência para o **desenvolvimento fullstack**, com o pé mais firme no backend: regras
+de negócio que precisam estar certas, dados que não podem se perder e sistemas que registram o que
+fizeram. Um desses sistemas concilia cerca de 40 mil registros num dia comum; outro está em uso numa loja
+de verdade.
 
 ---
 
