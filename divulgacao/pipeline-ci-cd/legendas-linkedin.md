@@ -15,7 +15,7 @@ Eu também uso IA para programar. Por isso mesmo levo a sério o caminho da imag
 
 1. Desenvolvimento: a mudança nasce numa branch separada. A main fica estável.
 2. Pull Request: a mudança é proposta, com contexto e diff, para ser lida antes de entrar.
-3. Integração Contínua (CI): a cada envio, uma máquina limpa roda lint, checagem de tipos, testes e build. Quebrou, não entra.
+3. Integração Contínua (CI): a cada envio, uma máquina limpa roda lint, checagem de tipos, testes e build. Quebrou, não entra. Passou e foi revisado, vem o merge na main.
 4. Preparação da versão: o build aprovado vira um artefato, o pacote pronto para publicar.
 5. CD: a entrega, que tem duas faces.
 6. Produção: a versão chega a quem usa. Daí em diante, é monitorar e saber voltar atrás (rollback).
@@ -26,6 +26,8 @@ As duas faces do CD confundem porque a sigla é a mesma:
 → Continuous Deployment: passou em todos os critérios, vai para produção sem aprovação manual.
 
 Para memorizar: o CI verifica, o Delivery deixa pronto, o Deployment publica sozinho. E o Deployment só é seguro quando os testes merecem confiança. Sem isso, ele automatiza a entrega do bug.
+
+Esse é o caminho básico. Ambiente de homologação (staging), feature flags, deploy gradual e o dia a dia de monitoramento e rollback também fazem parte, mas isso fica para outro post.
 
 O pipeline também tem limite. Ele pega o erro que alguém previu num teste. Não avisa que a regra de negócio foi mal entendida, nem que a IA escreveu um teste que só confirma o próprio erro. Isso aparece quando alguém lê.
 
@@ -51,5 +53,5 @@ Um projeto meu com esse fluxo aberto para ler, com PRs, CI e deploy: https://git
 ## Texto alternativo da imagem
 
 ```text
-Fluxo de um pipeline CI/CD em seis etapas: desenvolvimento, Pull Request, integração contínua (CI), preparação da versão, CD e aplicação em produção. O CD se divide em dois caminhos: Continuous Delivery, com aprovação de uma pessoa, e Continuous Deployment, automático. Identidade visual da CrowStack.
+Fluxo de um pipeline CI/CD em seis etapas: desenvolvimento, Pull Request, integração contínua (CI), preparação da versão, CD e aplicação em produção. Entre a CI e a preparação da versão acontece o merge na main. O CD se divide em dois caminhos: Continuous Delivery, com aprovação de uma pessoa, e Continuous Deployment, automático. Identidade visual da CrowStack.
 ```
