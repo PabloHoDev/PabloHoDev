@@ -18,7 +18,7 @@ Essa pessoa passa a impressão de ter pulado etapas só porque não digita tudo 
 
 A dúvida também bate em mim. Somo mais de 1.500 horas em certificados técnicos e já me perguntei se pulei etapas. Imagina quem está no começo.
 
-Para mim, a IA virou uma escada rolante. A subida ficou mais rápida, e dá até para chegar lá em cima parado, sem ter aprendido nada no caminho. Só que os degraus continuam lá. Estes são os que considero base para um dev iniciante:
+Para mim, a IA virou uma escada rolante: a subida ficou mais rápida. O código sai pronto em minutos, até para quem não entendeu o que pediu. Mas é a base que mostra se ele está certo e o que fazer quando quebra. Por isso, os degraus continuam lá. Estes são os que considero essenciais para um dev iniciante:
 
 1. Lógica: acompanhar o código e prever o resultado antes de rodar.
 2. Leitura: entender o código, o diff (o que mudou) e a mensagem de erro inteira.
