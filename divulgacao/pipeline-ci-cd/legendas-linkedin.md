@@ -27,6 +27,8 @@ As duas faces do CD confundem porque a sigla é a mesma:
 
 Para memorizar: o CI verifica, o Delivery deixa pronto, o Deployment publica sozinho. E o Deployment só é seguro quando os testes merecem confiança. Sem isso, ele automatiza a entrega do bug.
 
+Esse é o caminho básico. Ambiente de homologação (staging), feature flags, deploy gradual e o dia a dia de monitoramento e rollback também fazem parte, mas isso fica para outro post.
+
 O pipeline também tem limite. Ele pega o erro que alguém previu num teste. Não avisa que a regra de negócio foi mal entendida, nem que a IA escreveu um teste que só confirma o próprio erro. Isso aparece quando alguém lê.
 
 Por isso acho que gostar de ler virou requisito para quem está começando. Ler o diff, a documentação, a mensagem de erro inteira, o código dos outros. Ler até conseguir explicar com as próprias palavras.
