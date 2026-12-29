@@ -33,7 +33,7 @@ Por isso acho que gostar de ler virou requisito para quem está começando. Ler 
 
 Quem publica o que não leu e não saberia explicar está se enganando ao achar que sabe programar. A boa notícia é que isso se corrige: abra um PR no seu próprio projeto, mesmo trabalhando sozinho, e revise como se o código fosse de outra pessoa.
 
-A identidade visual da imagem é da CrowStack, marca que criei para desenvolver software de forma autônoma.
+A identidade visual da imagem é da CrowStack, marca que criei para desenvolver software de forma autônoma e com a qual já atendo clientes reais.
 
 Qual foi o último código gerado por IA que você recusou depois de ler?
 
