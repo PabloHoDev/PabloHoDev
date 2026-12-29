@@ -18,7 +18,7 @@ Essa pessoa passa a impressão de ter pulado etapas só porque não digita tudo 
 
 A dúvida também bate em mim. Somo mais de 1.500 horas em certificados técnicos e já me perguntei se pulei etapas. Imagina quem está no começo.
 
-Para mim, a IA virou uma escada rolante: a subida ficou mais rápida, e os degraus continuam lá. Estes são os que considero base para um dev iniciante:
+Para mim, a IA virou uma escada rolante. A subida ficou mais rápida, e dá até para chegar lá em cima parado, sem ter aprendido nada no caminho. Só que os degraus continuam lá. Estes são os que considero base para um dev iniciante:
 
 1. Lógica: acompanhar o código e prever o resultado antes de rodar.
 2. Leitura: entender o código, o diff (o que mudou) e a mensagem de erro inteira.
@@ -26,9 +26,9 @@ Para mim, a IA virou uma escada rolante: a subida ficou mais rápida, e os degra
 4. Git, testes e depuração: achar a falha e conseguir voltar atrás.
 5. Regra de negócio: saber o que o sistema deveria fazer.
 
-Um caso meu, de um projeto que concilia dados de uma empresa fictícia. Abri o resumo de uma execução, já no ar, e li: duração, R$ 786,00. Eram 786 milissegundos. O código de saída, que era 2, aparecia como R$ 2,00. O código tratava como dinheiro toda coluna chamada "valor", e a do resumo também se chamava assim. Nada quebrou e nenhum teste reclamou. Só dava para perceber lendo a tela e sabendo o que cada número significa. Corrigi, e agora existe um teste para isso.
+Um caso meu, de um projeto que concilia dados de uma empresa fictícia. Abri o resumo de uma execução, já no ar, e li: duração, R$ 786,00. Eram 786 milissegundos. O código tratava como dinheiro toda coluna chamada "valor", e a do resumo também se chamava assim. Nada quebrou e nenhum teste reclamou. Quem pegou o erro foram os degraus 2 e 3: ler a tela com atenção e saber de onde vinha aquele número. Corrigi, e agora existe um teste para isso.
 
-No post sobre pipeline, escrevi que a automação não avisa quando a regra foi mal entendida. A IA também pode entender errado o que um dado significa e entregar um código bonito, que roda. Para desconfiar dele, você precisa da base.
+Esse foi fácil de notar, porque duração não é dinheiro. Difícil é quando a IA entende errado a regra de negócio e entrega um número que parece certo. Aí nem o pipeline do meu outro post avisa. Para desconfiar, você precisa da base.
 
 Se você está começando e usa IA, não precisa se sentir uma fraude. Pegue o último código que ela gerou para você e explique em voz alta, linha por linha. Onde você travar está o degrau que falta, e dá para voltar nele hoje.
 
