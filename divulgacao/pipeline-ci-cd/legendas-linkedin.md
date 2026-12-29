@@ -15,7 +15,7 @@ Eu também uso IA para programar. Por isso mesmo levo a sério o caminho da imag
 
 1. Desenvolvimento: a mudança nasce numa branch separada. A main fica estável.
 2. Pull Request: a mudança é proposta, com contexto e diff, para ser lida antes de entrar.
-3. Integração Contínua (CI): a cada envio, uma máquina limpa roda lint, checagem de tipos, testes e build. Quebrou, não entra.
+3. Integração Contínua (CI): a cada envio, uma máquina limpa roda lint, checagem de tipos, testes e build. Quebrou, não entra. Passou e foi revisado, vem o merge na main.
 4. Preparação da versão: o build aprovado vira um artefato, o pacote pronto para publicar.
 5. CD: a entrega, que tem duas faces.
 6. Produção: a versão chega a quem usa. Daí em diante, é monitorar e saber voltar atrás (rollback).
