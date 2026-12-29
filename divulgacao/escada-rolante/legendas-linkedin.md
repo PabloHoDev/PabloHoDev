@@ -48,5 +48,5 @@ A correção que citei no texto está aberta para ler, com o antes e depois, a c
 ## Texto alternativo da imagem
 
 ```text
-Pessoa subindo uma escada rolante de cinco degraus. De baixo para cima: lógica; leitura; banco de dados e web; Git, testes e depuração; regra de negócio. Título: "A IA acelera a subida. Os degraus continuam lá." Identidade visual da CrowStack.
+Pessoa subindo uma escada rolante, vista de lado, com cinco degraus numerados e a legenda "IA: sobe mais rápido". De baixo para cima: lógica; leitura; banco de dados e web; Git, testes e depuração; regra de negócio. Título: "A IA acelera a subida. Os degraus continuam lá." Identidade visual da CrowStack.
 ```
