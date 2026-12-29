@@ -28,7 +28,7 @@ Para mim, a IA virou uma escada rolante: a subida ficou mais rápida. O código 
 
 Um caso meu, de um projeto que concilia dados de uma empresa fictícia. Abri o resumo de uma execução, já no ar, e li: duração, R$ 786,00. Eram 786 milissegundos. O código tratava como dinheiro toda coluna chamada "valor", e a do resumo também se chamava assim. Nada quebrou e nenhum teste reclamou. Quem pegou o erro foram os degraus 2 e 3: ler a tela com atenção e saber de onde vinha aquele número. Corrigi, e agora existe um teste para isso.
 
-Esse foi fácil de notar, porque duração não é dinheiro. Difícil é quando a IA entende errado a regra de negócio e entrega um número que parece certo. Aí nem o pipeline do meu outro post avisa. Para desconfiar, você precisa da base.
+Esse foi fácil de notar, porque duração não é dinheiro. Difícil é quando a IA entende errado a regra de negócio e entrega um número que parece certo. Aí nem o pipeline de testes, que expliquei em outro post, avisa. Para desconfiar, você precisa da base.
 
 Se você está começando e usa IA, não precisa se sentir uma fraude. Pegue o último código que ela gerou para você e explique em voz alta, linha por linha. Onde você travar está o degrau que falta, e dá para voltar nele hoje.
 
@@ -42,7 +42,9 @@ Qual degrau você descobriu que tinha pulado?
 Publicar logo depois do post.
 
 ```text
-A correção que citei no texto está aberta para ler, com o antes e depois, a causa e os testes: https://github.com/PabloHoDev/pending-reconciliation/pull/244
+O caso dos R$ 786,00 está aberto para quem quiser analisar: https://github.com/PabloHoDev/pending-reconciliation/pull/244
+
+Se você nunca leu um Pull Request, comece pela tabela "No ar | Agora", que mostra o antes e o depois. Depois abra a aba "Files changed" e tente explicar o que mudou. Se travar em alguma parte, pergunte aqui.
 ```
 
 ## Texto alternativo da imagem
