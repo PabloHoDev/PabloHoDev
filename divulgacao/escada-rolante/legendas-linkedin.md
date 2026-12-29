@@ -12,7 +12,7 @@ vezes as disciplinas repetidas). O caso dos valores em reais é o PR #244 do `pe
 ```text
 Pular etapa, hoje, é publicar um código que você não sabe explicar.
 
-Vi uma imagem de um homem tentando subir uma escada sem pisar nos degraus da base. Cada degrau era uma etapa da carreira em desenvolvimento de software. Lembrei na hora de quem está começando agora, já com a IA do lado.
+Vi uma imagem de um homem tentando subir uma escada sem pisar nos degraus da base. Cada degrau era uma etapa da carreira em desenvolvimento de software. Lembrei na hora de quem está começando agora, já com a IA do lado. Então decidi fazer a minha versão da escada.
 
 Essa pessoa passa a impressão de ter pulado etapas só porque não digita tudo à mão. Acho injusto. Eu sei programar do jeito antigo e quase não programo mais assim. Tirando um ajuste simples, a IA escreve, e eu leio, corrijo e decido.
 
