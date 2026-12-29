@@ -53,5 +53,5 @@ Um projeto meu com esse fluxo aberto para ler, com PRs, CI e deploy: https://git
 ## Texto alternativo da imagem
 
 ```text
-Fluxo de um pipeline CI/CD em seis etapas: desenvolvimento, Pull Request, integração contínua (CI), preparação da versão, CD e aplicação em produção. O CD se divide em dois caminhos: Continuous Delivery, com aprovação de uma pessoa, e Continuous Deployment, automático. Identidade visual da CrowStack.
+Fluxo de um pipeline CI/CD em seis etapas: desenvolvimento, Pull Request, integração contínua (CI), preparação da versão, CD e aplicação em produção. Entre a CI e a preparação da versão acontece o merge na main. O CD se divide em dois caminhos: Continuous Delivery, com aprovação de uma pessoa, e Continuous Deployment, automático. Identidade visual da CrowStack.
 ```
