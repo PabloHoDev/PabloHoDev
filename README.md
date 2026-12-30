@@ -2,12 +2,12 @@
 
 **Transformo dados e processos complexos em sistemas que funcionam.**
 
-Minha base é Business Intelligence, automação e análise de dados. Estruturei do zero dois processos
-nacionais sem operação consolidada, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a
-R$ 700 mil analisados por mês. Criei o processo operacional da equipe, com indicadores, dashboards e
-integrações.
+Venho de Business Intelligence, automação e análise de dados. Estruturei do zero dois processos
+nacionais, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700 mil analisados por
+mês. Criei a operação da equipe, os indicadores, os dashboards e as integrações.
 
-Agora levo essa experiência para o **desenvolvimento fullstack**, com o pé mais firme no backend: regras
+Trabalhando com dados, aprendi a entender o negócio antes de abrir o editor. Agora levo isso para o
+**desenvolvimento fullstack**, com o pé mais firme no backend: regras
 de negócio que precisam estar certas, dados que não podem se perder e sistemas que registram o que
 fizeram. Um desses sistemas concilia cerca de 40 mil registros num dia comum; outro está em uso numa loja
 de verdade.
@@ -18,9 +18,9 @@ de verdade.
 
 Cada projeto mostra a situação real dele. O que ainda não existe aparece como pendente.
 
-### Conciliação diária de pendências · [`pending-reconciliation`](https://github.com/PabloHoDev/pending-reconciliation)
+### Conciliação diária de pendências · [`pending-reconciliation`](https://github.com/PabloHoDev/pending-reconciliation) · [demo](https://orvalia-crp.vercel.app)
 
-`em construção` · TypeScript · Node.js · Next.js · Drizzle · PostgreSQL · Vitest · Playwright
+`demo no ar, em construção` · TypeScript · Node.js · Next.js · Drizzle · PostgreSQL · Vitest · Playwright
 
 **O problema:** todo dia um ERP exporta um extrato de repasses. Num dia comum são cerca de 40 mil, e
 nos picos são bem mais. Esse extrato precisa virar a lista de
@@ -28,11 +28,12 @@ pendências de cada parceiro. É preciso atualizar as que já estão em acompanh
 e separar as devolvidas, sem perder nenhum protocolo. Antes, isso era feito com planilhas e macros.<br>
 **O que construí:** um motor de conciliação idempotente e transacional, com regras versionadas. O
 Postgres é organizado em camadas (`raw → staging → crp → analytics`), com histórico SCD2 e auditoria de
-antes e depois. Tudo roda com dados sintéticos de uma empresa fictícia.<br>
-**Onde está:** as etapas 0 a 4 de um roteiro que vai da 0 à 8 estão prontas, até a release
-[`v0.3.0`](https://github.com/PabloHoDev/pending-reconciliation/releases/tag/v0.3.0): gerador sintético,
-resolução de entidades e estados com SCD2, auditoria e travas. Faltam a camada analítica, a aplicação
-web para operar o processo e a demo no ar.
+antes e depois. Uma aplicação web opera o processo, com permissões conferidas no servidor e no banco.
+Tudo roda com dados sintéticos de uma empresa fictícia.<br>
+**Onde está:** as etapas 0 a 6 de um roteiro que vai da 0 à 8 estão prontas, até a release
+[`v0.5.0`](https://github.com/PabloHoDev/pending-reconciliation/releases/tag/v0.5.0), com a camada
+analítica e a interface web. A [demo](https://orvalia-crp.vercel.app) está no ar desde 28/12/2026 e avança
+um dia útil por dia. Falta fechar as etapas 7 (operação da demo) e 8 (versão 1.0.0).
 
 ### Gestão para pequeno comércio · [`gestao-comercio`](https://github.com/PabloHoDev/gestao-comercio) · [`vitrine-loja`](https://github.com/PabloHoDev/vitrine-loja)
 
@@ -46,20 +47,21 @@ real. O repositório é a versão aberta, com marca e dados fictícios. Nada é 
 usuário de banco sem `DROP` nem `ALTER`, calcula dinheiro em centavos e roda numa hospedagem
 compartilhada sem SSH, com o pacote de deploy montado pela CI. A vitrine é um site estático em Next.js:
 o carrinho vira um pedido no WhatsApp, com um link que recalcula os valores pelo catálogo, e já está
-[no ar](https://vitrine-loja-crowstack.vercel.app). Na gestão ainda faltam os dados de demonstração e a
-demo pública, e falta a integração entre os dois.
+[no ar](https://vitrine-loja-crowstack.vercel.app). A gestão já tem o modo demonstração, com dados
+fictícios, mas falta publicá-lo. Também falta a integração entre os dois.
 
 ### Crowslot · [`crowslot-saas`](https://github.com/PabloHoDev/crowslot-saas)
 
-`em desenvolvimento` · Next.js · TypeScript · Prisma · PostgreSQL · Auth.js · Zod · Stripe
+`em desenvolvimento` · Next.js · TypeScript · Prisma · PostgreSQL · Auth.js · Zod
 
 **O problema:** um SaaS de agenda para salões e barbearias, em que várias empresas dividem o mesmo
 banco e nenhuma pode ver os dados de outra.<br>
 **O que construí:** o isolamento por organização é resolvido no servidor e reforçado pelo próprio
 Postgres. Se algum código esquecer um filtro, o banco recusa a escrita. Também fiz papéis
-`OWNER/ADMIN/MEMBER`, limites por plano, convites com expiração e log de auditoria. A agenda sem
-horários sobrepostos é garantida por uma restrição no banco. A cobrança com Stripe ainda está em
-andamento.
+`OWNER/ADMIN/MEMBER`, limites por plano, convites com expiração e log de auditoria. Uma restrição no
+banco impede horários sobrepostos.<br>
+**Onde está:** equipe, clientes e serviços estão prontos. A agenda é a etapa atual: o banco está modelado
+e faltam as telas. A cobrança com Stripe e a demo no ar ainda estão planejadas.
 
 ### excel-sync-tool · [repositório](https://github.com/PabloHoDev/excel-sync-tool) · [demo](https://excel-sync-tool.vercel.app)
 
@@ -79,8 +81,8 @@ em menos de 1 segundo.
 Um motor que transforma processos de aprovação em fluxos versionados e auditáveis. Ele recusa
 definições com estados inalcançáveis ou becos sem saída e só permite as transições previstas, com
 autorização por papel e regras como `amount > 10000`. O domínio é Java puro, sem Spring, JPA nem HTTP,
-e é testado sem infraestrutura. As decisões estão registradas em 9 ADRs. A versão 0.1.0 está
-implementada e em validação.
+e é testado sem infraestrutura. As decisões estão registradas em 12 ADRs. O núcleo do motor, a segurança
+e o console web, que formam a versão 0.1.0, estão prontos. Ainda não há demo no ar.
 
 <details>
 <summary>Outros projetos</summary>
@@ -107,7 +109,7 @@ Só entra aqui o que está em algum projeto acima.
 | Backend            | Node.js, Spring Boot, Laravel, Next.js (App Router, Server Actions) | conciliação, gestão, Crowslot, workflow engine |
 | Dados              | PostgreSQL, MySQL, Prisma, Drizzle, pandas, openpyxl              | conciliação, gestão, Crowslot, excel-sync-tool |
 | Qualidade          | Vitest, Playwright, Pest, pytest, xUnit, GitHub Actions, CodeQL   | conciliação, gestão, Crowslot, excel-sync-tool, workflow engine |
-| Infra              | Docker Compose, Vercel, Neon                                      | workflow engine, demo do excel-sync-tool  |
+| Infra              | Docker Compose, Vercel, Neon                                      | workflow engine, demos da conciliação e do excel-sync-tool |
 
 ## Como trabalho
 
@@ -125,6 +127,8 @@ decisões documentadas. Ainda erro, mas cada projeto sai mais bem feito que o an
 ## Formação
 
 **Bacharelado em Ciência da Computação**, com conclusão prevista para o 1º semestre de 2027.
+A partir de 2027, duas pós-graduações: **Cibersegurança** e **Engenharia de IA**.
+
 Somando as cargas dos meus 15 certificados, são 1.529,5 horas: 5 certificações de competência da
 graduação e 10 cursos livres.
 

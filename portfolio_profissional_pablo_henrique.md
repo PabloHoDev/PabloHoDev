@@ -39,12 +39,17 @@ automação de fluxos com arquivos. A apresentação conta essa origem
 
 ### Apresentação adotada no README
 
-> Venho da análise de dados e da operação, onde todo dia chega uma base
-> nova, a planilha de controle tem uma aba por equipe e alguém confere
-> tudo linha por linha. Quase tudo o que está aqui nasceu desse tipo de
-> problema. Hoje meu foco é backend: regras de negócio que precisam
-> estar certas, dados que não podem se perder e sistemas que registram o
-> que fizeram.
+> Transformo dados e processos complexos em sistemas que funcionam.
+>
+> Venho de Business Intelligence, automação e análise de dados.
+> Estruturei do zero dois processos nacionais, com mais de 10 regionais.
+> Trabalhando com dados, aprendi a entender o negócio antes de abrir o
+> editor. Agora levo isso para o desenvolvimento fullstack, com o pé mais
+> firme no backend.
+
+Trecho resumido. O texto completo está no `README.md` e acompanha a
+abertura do "Sobre" do LinkedIn (`divulgacao/perfil-linkedin/sobre.md`):
+ao mudar um, mude o outro.
 
 ### Título profissional (decidido em 27/11/2026)
 
@@ -97,7 +102,7 @@ Apresentar nome, especialidade, resumo profissional e links de contato.
 Conteúdo previsto:
 
 -   Nome: Pablo Henrique Oliveira.
--   Título profissional: Software Engineer \| Backend.
+-   Título profissional: o decidido na seção 2.
 -   Mensagem central do portfólio.
 -   Links para GitHub e LinkedIn.
 
@@ -113,7 +118,7 @@ o que aparece em algum projeto.
   --------------- --------------------------------------------- ------------------------------------------
   Linguagens      TypeScript, Java, Python, PHP, C#             destaques; C# só no dungeon crawler (outros)
   Backend         Node.js, Spring Boot, Laravel, Next.js        pending-reconciliation, gestao-comercio, crowslot, workflow engine
-  Arquitetura     REST, domínio isolado, ADRs                   workflow engine (9 ADRs), dungeon crawler
+  Arquitetura     REST, domínio isolado, ADRs                   workflow engine (12 ADRs), dungeon crawler
   Dados           PostgreSQL, MySQL, Prisma, Drizzle, pandas,   pending-reconciliation, gestao-comercio, crowslot,
                   openpyxl                                      excel-sync-tool
   Qualidade       Vitest, Playwright, Pest, pytest, xUnit,      CI nos 5 projetos em destaque
@@ -139,9 +144,9 @@ deve explicar:
 4.  Quais tecnologias foram utilizadas.
 5.  Onde acessar o repositório.
 
-Projetos em destaque (revisado em 15/12/2026, na ordem do README):
+Projetos em destaque (revisado em 30/12/2026, na ordem do README):
 
-#### pending-reconciliation (em construção)
+#### pending-reconciliation (demo no ar, em construção)
 
 -   TypeScript, Node.js, Next.js, Drizzle, PostgreSQL, Vitest,
     Playwright.
@@ -151,8 +156,9 @@ Projetos em destaque (revisado em 15/12/2026, na ordem do README):
 -   Volume: cerca de 40 mil num dia comum. Pode chegar a 150 mil, e a
     400 mil só raramente, fora da rotina. No README: "cerca de 40 mil,
     bem mais nos picos".
--   Etapas 0 a 4 de 8 prontas (release `v0.3.0`). Faltam a camada
-    analítica, a interface web e a demo no ar (#12).
+-   Etapas 0 a 6 de 8 prontas (release `v0.5.0`), com a camada analítica
+    e a interface web. A demo está no ar desde 28/12/2026
+    (<https://orvalia-crp.vercel.app>). Falta fechar as etapas 7 e 8.
 
 #### gestao-comercio + vitrine-loja (em construção)
 
@@ -163,17 +169,18 @@ Projetos em destaque (revisado em 15/12/2026, na ordem do README):
     Nada é apagado (trigger anti-DELETE, estorno com auditoria), dois
     usuários de banco, dinheiro em centavos, deploy sem SSH.
 -   Entrou em 03/12/2026, quando os dois repositórios ficaram públicos.
-    A vitrine está no ar (v0.5.0). Na gestão faltam os dados de
-    demonstração, a demo pública e os prints, e falta a integração
-    vitrine ↔ gestão. A vitrine não entra no `ls projetos/`
+    A vitrine está no ar (v0.5.0). A gestão já tem os dados e o modo
+    demonstração no código; faltam publicar a demo, os prints e a
+    integração vitrine ↔ gestão. A vitrine não entra no `ls projetos/`
     por espaço: aparece na seção da gestão.
 
 #### crowslot-saas (em desenvolvimento)
 
--   Next.js, Prisma, PostgreSQL, Auth.js, Zod, Stripe.
+-   Next.js, Prisma, PostgreSQL, Auth.js, Zod.
 -   SaaS multi-tenant com isolamento reforçado pelo banco, RBAC, limites
     por plano e agenda sem sobreposição garantida pelo Postgres.
--   Ainda faltam a agenda completa, o Stripe, os testes E2E e o deploy.
+-   Equipe, clientes e serviços prontos. Faltam as telas da agenda, a
+    cobrança com Stripe, os testes de integração e o deploy.
 
 #### excel-sync-tool (funcionando, com demo online)
 
@@ -183,10 +190,10 @@ Projetos em destaque (revisado em 15/12/2026, na ordem do README):
 
 #### Enterprise Workflow Engine (em desenvolvimento)
 
--   Java 25, Spring Boot, PostgreSQL, Docker. API REST, console web, 9
+-   Java 25, Spring Boot, PostgreSQL, Docker. API REST, console web, 12
     ADRs, CI e CodeQL.
--   O README do repositório diz "versão 0.1.0 implementada, aguardando
-    validação e publicação". A demo só roda localmente.
+-   Etapas 00 a 02 prontas (versão 0.1.0): núcleo do motor, segurança e
+    console web. Ainda não há demo no ar.
 -   Domínio em Java puro, sem Spring nem JPA.
 
 #### Fora do destaque
