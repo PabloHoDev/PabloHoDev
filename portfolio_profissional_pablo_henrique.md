@@ -153,9 +153,7 @@ Projetos em destaque (revisado em 30/12/2026, na ordem do README):
 -   Motor de conciliação diária de um extrato com cerca de 40 mil
     repasses. É idempotente e transacional, usa Postgres em camadas com
     SCD2 e auditoria, e roda só com dados sintéticos.
--   Volume: cerca de 40 mil num dia comum. Pode chegar a 150 mil, e a
-    400 mil só raramente, fora da rotina. No README: "cerca de 40 mil,
-    bem mais nos picos".
+-   Volume no README: "cerca de 40 mil, bem mais nos picos".
 -   Etapas 0 a 6 de 8 prontas (release `v0.5.0`), com a camada analítica
     e a interface web. A demo está no ar desde 28/12/2026
     (<https://orvalia-crp.vercel.app>). Falta fechar as etapas 7 e 8.
@@ -227,14 +225,9 @@ Possíveis frentes de apresentação:
 -   Padronização e controle operacional.
 -   Integração e consolidação de informações.
 
-Indicadores que podem ser avaliados para inclusão, desde que possam ser
-divulgados e contextualizados:
-
--   Processos com abrangência em 13 unidades federativas.
--   Operações envolvendo mais de 27 profissionais.
-
-Os números precisam ser apresentados com contexto e sem expor
-informações confidenciais da organização.
+Indicadores de abrangência e de equipe só entram depois de confirmado que
+podem ser divulgados. Até lá, os números não ficam neste documento, que é
+público.
 
 ### 4.5. Atualmente construindo --- Currently Building
 
