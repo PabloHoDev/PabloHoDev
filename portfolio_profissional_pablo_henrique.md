@@ -41,7 +41,8 @@ automação de fluxos com arquivos. A apresentação conta essa origem
 
 > Transformo dados e processos complexos em sistemas que funcionam.
 >
-> Venho de Business Intelligence, automação e análise de dados.
+> Sou engenheiro e cientista de dados, com experiência em Business
+> Intelligence e automação.
 > Estruturei do zero dois processos nacionais, com mais de 10 regionais.
 > Trabalhando com dados, aprendi a entender o negócio antes de abrir o
 > editor. Agora levo isso para o desenvolvimento fullstack, com o pé mais
@@ -51,13 +52,14 @@ Trecho resumido. O texto completo está no `README.md` e acompanha a
 abertura do "Sobre" do LinkedIn (`divulgacao/perfil-linkedin/sobre.md`):
 ao mudar um, mude o outro.
 
-### Título profissional (decidido em 27/11/2026)
+### Título profissional (decidido em 01/01/2027)
 
-Usa o que está na bio do GitHub: **Fullstack Developer in transition \|
-Data Scientist background**. No README, em português: "fullstack em
-transição · background em ciência de dados", com o backend como ponto
-mais forte. A proposta anterior, "Software Engineer \| Backend", foi
-descartada.
+Usa o que está na bio do GitHub: **Data Engineer & Data Scientist \|
+Transitioning to Fullstack Development**. Em português: "engenheiro e
+cientista de dados · em transição para fullstack", com o backend como
+ponto mais forte no desenvolvimento. A experiência em dados vem primeiro
+porque já existe. O título de 27/11/2026 abria pela transição e tratava
+os dados como "background".
 
 ### Princípio de comunicação
 

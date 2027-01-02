@@ -1,10 +1,10 @@
-<img src="assets/header.svg" width="100%" alt="Terminal com os comandos whoami, cat foco.txt e ls projetos: Pablo Henrique Oliveira, backend, automação e dados.">
+<img src="assets/header.svg" width="100%" alt="Terminal com os comandos whoami, cat foco.txt e ls projetos: Pablo Henrique Oliveira, engenheiro e cientista de dados em transição para fullstack.">
 
 **Transformo dados e processos complexos em sistemas que funcionam.**
 
-Venho de Business Intelligence, automação e análise de dados. Estruturei do zero dois processos
-nacionais, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700 mil analisados por
-mês. Criei a operação da equipe, os indicadores, os dashboards e as integrações.
+Sou engenheiro e cientista de dados, com experiência em Business Intelligence e automação. Estruturei do
+zero dois processos nacionais, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700
+mil analisados por mês. Criei a operação da equipe, os indicadores, os dashboards e as integrações.
 
 Trabalhando com dados, aprendi a entender o negócio antes de abrir o editor. Agora levo isso para o
 **desenvolvimento fullstack**, com o pé mais firme no backend: regras
