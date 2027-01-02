@@ -16,7 +16,7 @@
     <text x="80" y="170"><tspan class="prompt">~ $</tspan><tspan class="cmd"> whoami</tspan></text>
     <text x="80" y="234" class="name">Pablo Henrique Oliveira</text>
     <text x="80" y="310"><tspan class="prompt">~ $</tspan><tspan class="cmd"> cat foco.txt</tspan></text>
-    <text x="80" y="356" class="out">fullstack em transição · background em ciência de dados</text>
+    <text x="80" y="356" class="out" style="font-size: 28px">engenheiro e cientista de dados · em transição para fullstack</text>
     <text x="80" y="432"><tspan class="prompt">~ $</tspan><tspan class="cmd"> ls projetos/</tspan></text>
     <text x="80" y="478" class="out">pending-reconciliation  crowslot  workflow-engine</text>
     <text x="80" y="524" class="out">excel-sync-tool  gestao-comercio</text>
