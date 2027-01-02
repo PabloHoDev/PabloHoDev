@@ -1,6 +1,6 @@
 # LinkedIn: título e "Sobre"
 
-Texto do perfil (30/12/2026). Cada projeto aparece com a situação que o repositório dele mostra, e o que
+Texto do perfil (01/01/2027). Cada projeto aparece com a situação que o repositório dele mostra, e o que
 ainda não começou fica em "Próximos projetos". Antes da lista, um parágrafo diz onde os projetos estão e
 o que dá para abrir. "Funcionando" vem primeiro: quem lê vê antes o que já pode testar.
 
@@ -11,15 +11,23 @@ detalhe fica no README dele.
 ## Título (headline)
 
 ```text
-Desenvolvedor Fullstack em transição | BI, dados e automação | TypeScript · Next.js · Node.js · PostgreSQL · Python
+Engenheiro de Dados e Cientista de Dados | Em transição para Desenvolvimento Fullstack | Python · SQL · ETL · Power BI | TypeScript · React · Node.js · PostgreSQL
 ```
+
+Em inglês, para o perfil em segundo idioma:
+
+```text
+Data Engineer & Data Scientist | Transitioning to Fullstack Development | Python · SQL · ETL · Power BI | TypeScript · React · Node.js · PostgreSQL
+```
+
+Sem emojis no título (até 220 caracteres). No "Sobre", eles marcam as seções.
 
 ## Sobre
 
 ```text
 Transformo dados e processos complexos em sistemas que funcionam.
 
-Venho de Business Intelligence, automação e análise de dados. Estruturei do zero dois processos nacionais, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700 mil analisados por mês. Criei a operação da equipe, os indicadores, os dashboards e as integrações.
+Sou engenheiro e cientista de dados, com experiência em Business Intelligence e automação. Estruturei do zero dois processos nacionais, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700 mil analisados por mês. Criei a operação da equipe, os indicadores, os dashboards e as integrações.
 
 💡 Por que dados + desenvolvimento?
 Trabalhando com dados, aprendi a entender o negócio antes de abrir o editor. Agora levo isso para o desenvolvimento fullstack.
@@ -65,7 +73,29 @@ A partir de 2027, duas pós-graduações: Cibersegurança e Engenharia de IA
 🔗 CrowStack: https://crowstack.com.br
 ```
 
+## Bios do GitHub e do Instagram
+
+Dizem o mesmo que o título do LinkedIn. Ao mudar um, mude os outros.
+
+GitHub (até 160 caracteres):
+
+```text
+📊 Data Engineer & Data Scientist | 💻 Transitioning to Fullstack Development | 🐍 Python & SQL | TypeScript · React · Node.js
+```
+
+Instagram (até 150 caracteres):
+
+```text
+📊 Engenheiro e cientista de dados
+💻 Em transição para dev fullstack
+🐍 Python · SQL · TypeScript · React
+👇 Meus projetos
+```
+
 ## O que mudou em relação ao texto anterior
+
+Em 01/01/2027, o título e a abertura passaram a dizer primeiro a experiência em engenharia e ciência de
+dados, e a transição para fullstack vem depois. As pós-graduações ficam só em "Formação" até começarem.
 
 Em 30/12/2026, conferido com o repositório de cada projeto:
 
@@ -97,4 +127,4 @@ Decisões que continuam valendo:
 | `citara` começar de verdade (#15) | Sai de "Próximos" e entra em "Em desenvolvimento" |
 | Tempo real (#16) ou mobile (#17) prontos | Entra na descrição do Crowslot |
 | `orvalia-commerce` começar de verdade (#18) | Sai de "Próximos" e entra em "Em desenvolvimento" |
-| Início das pós-graduações | Trocar "a partir de 2027" pela situação de cada uma |
+| Início das pós-graduações | Trocar "a partir de 2027" pela situação de cada uma e pôr "Pós em Engenharia de IA (em curso)" no título |
