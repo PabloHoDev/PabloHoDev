@@ -2,9 +2,13 @@
 
 **Transformo dados e processos complexos em sistemas que funcionam.**
 
-Sou engenheiro e cientista de dados, com experiência em Business Intelligence e automação. Estruturei do
-zero dois processos nacionais, com mais de 10 regionais: um passa de R$ 1 milhão e o outro chega a R$ 700
-mil analisados por mês. Criei a operação da equipe, os indicadores, os dashboards e as integrações.
+Sou engenheiro e cientista de dados, em transição para o desenvolvimento fullstack. Estruturei do zero dois
+processos nacionais, com mais de 10 regionais: um passa de R$ 1 milhão analisados por mês e o outro chega a
+R$ 700 mil. Na engenharia, construí as integrações. Na análise, criei os indicadores e os dashboards que
+acompanham os dois processos. Também montei a operação da equipe.
+
+Na ciência de dados, meu projeto de conciliação detecta anomalias de volume e prevê o backlog. Comparei 41
+modelos de previsão e fiquei com o mais simples, porque nenhum o superou.
 
 Trabalhando com dados, aprendi a entender o negócio antes de abrir o editor. Agora levo isso para o
 **desenvolvimento fullstack**, com o pé mais firme no backend: regras

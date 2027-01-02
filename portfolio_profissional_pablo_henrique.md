@@ -41,9 +41,9 @@ automação de fluxos com arquivos. A apresentação conta essa origem
 
 > Transformo dados e processos complexos em sistemas que funcionam.
 >
-> Sou engenheiro e cientista de dados, com experiência em Business
-> Intelligence e automação.
-> Estruturei do zero dois processos nacionais, com mais de 10 regionais.
+> Sou engenheiro e cientista de dados, em transição para o
+> desenvolvimento fullstack. Estruturei do zero dois processos
+> nacionais, com mais de 10 regionais.
 > Trabalhando com dados, aprendi a entender o negócio antes de abrir o
 > editor. Agora levo isso para o desenvolvimento fullstack, com o pé mais
 > firme no backend.
